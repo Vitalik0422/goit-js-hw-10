@@ -1,30 +1,21 @@
-# goit-js-hw-09
+GoIT JS HW-10 — Asynchronous JavaScript
 
-## Description
+Module 10 — Asynchronous JavaScript: timers, intervals, and Promises
 
-Home assignment #9 from GoIT JavaScript course.  
-Practice working with npm packages, ES Modules, SimpleLightbox library and
-localStorage.
+📋 Tasks Task 1 — Countdown Timer A countdown timer with date selection via
+flatpickr that updates the interface every second and stops when time runs out.
+Features:
 
-## Tasks
+Date selection via flatpickr library Validation — date must be in the future
+Start button is disabled until a valid date is selected Countdown in xx:xx:xx:xx
+format Timer stops at 00:00:00:00 Notifications via iziToast
 
-### Task 1 — Image Gallery
+Task 2 — Promise Generator A form that creates a promise with a specified delay
+and state (fulfilled/rejected). Features:
 
-Dynamic image gallery built with vanilla JS.  
-Clicking on an image opens a modal with a full-size version using the
-**SimpleLightbox** library.  
-Captions are displayed from the `alt` attribute with a 250ms delay.
+Delay input in milliseconds Promise state selection via radio buttons Result
+displayed via iziToast with the corresponding delay
 
-### Task 2 — Feedback Form
+🛠 Tech Stack
 
-A feedback form with **localStorage** persistence.  
-Field values are saved on every `input` event and restored on page reload.  
-On submit — validates that both fields are filled, logs `formData` to the
-console and clears the storage.
-
-## Technologies
-
-- Vite
-- JavaScript (ES Modules)
-- SimpleLightbox
-- localStorage API
+Vanilla JavaScript (ES6+) Vite flatpickr — date picker iziToast — notifications

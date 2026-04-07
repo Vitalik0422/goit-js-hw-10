@@ -1,0 +1,26 @@
+@import 'simplelightbox/dist/simple-lightbox.css';
+
+.timerContainer {
+  display: flex;
+  justify-content: center;
+}
+.timerSection {
+  margin: 0 auto;
+  max-width: 100%;
+}
+.timer {
+  display: flex;
+  column-gap: 30px;
+  margin-top: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  column-gap: 40px;
+}
+.value {
+  font-size: 36px;
+  text-align: center;
+}
